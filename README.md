@@ -1,5 +1,17 @@
 # readiness-probe
 
+**The problem.** An AI shopping agent sees a storefront, and nobody measures what it can actually read.
+
+**What you get.**
+
+- Measures what an agent can extract: JSON-LD entities, required-field coverage, product feeds.
+- Checks the agent-checkout surfaces: can the agent actually place the order.
+- Anonymous GET, no browser automation - one command and a JSON report.
+- Includes a control group, so the number means something.
+- Reproducible: the same storefront gives the same measurement.
+- MIT, and it answers a question a store owner can act on.
+
+
 [![CI](https://github.com/Balanov/readiness-probe/actions/workflows/ci.yml/badge.svg)](https://github.com/Balanov/readiness-probe/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Stars](https://img.shields.io/github/stars/Balanov/readiness-probe?style=flat-square&label=stars)](https://github.com/Balanov/readiness-probe)
 
 **Измеритель готовности интернет-магазина к покупкам через ИИ-агента.**
